@@ -92,7 +92,7 @@ support-ticket-management/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/eshvari-kanathe/support-ticket-management.git
 ```
 
 Navigate into the project:
